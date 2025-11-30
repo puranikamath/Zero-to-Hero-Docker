@@ -1,0 +1,14 @@
+Day-1
+about docker
+docker images
+docker file instruction
+docker container
+install docker windows
+How does docker or container work internally ?
+What are cgroups and namespaces and how it is related to docker? 
+What are linux containers? 
+docker kernal fetures
+Namespace
+C-group
+chroo
+How Docker will limit resources to containers?
